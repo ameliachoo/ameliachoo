@@ -11,7 +11,7 @@
 Recent Games Computing graduate with <strong>First-Class Honours</strong> from the University of Lincoln 👩‍🎓
 
 Currently, I work as a Front-End Web-Developer for SUMS. I have previously worked for Synx Games as a Game Artist and Graphic Designer. I also spend a lot of my time working on
-personal projects involving Web Development and Game Developments.
+personal projects involving Web Development and Game Development.
 
 I love projects where code and art meet, bringing a designer's eye to everything I build, focusing on accessibility and inclusivity.
 
